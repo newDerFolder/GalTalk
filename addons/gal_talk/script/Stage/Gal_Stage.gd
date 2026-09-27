@@ -1,3 +1,15 @@
-class_name Gal_Stage extends Node2D
+class_name Gal_Stage extends Control
 
-@export var mark_points:Dictionary[String,Vector2]={}
+
+@export var story:Gal_SceneRes
+@export var role_pos_dict:Dictionary[Gal_Enum.RolePosition,Vector2]={}
+
+
+
+func _ready() -> void:
+	if story==null:
+		push_error("story is null")
+
+
+func next_black():
+	pass

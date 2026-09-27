@@ -1,0 +1,14 @@
+class_name Gal_Stagehand extends Node
+
+func _ready() -> void:
+	var stage=get_parent()
+	if stage is Gal_Stage:
+		pass
+	else:
+		push_error("get_parent() is not Gal_Stage")
+
+
+func apply_make(stage:Gal_Stage)->void:
+	for i in get_children():
+		if i is Gal_BlockingMark:
+			stage.blocking_dict[i.blocking]=i.position
