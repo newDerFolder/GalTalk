@@ -15,6 +15,10 @@ run/main_scene="uid://dygt4bojsxx84"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 config/icon="res://icon.svg"
 
+[autoload]
+
+GalTalk="*uid://cc4qv1lakwjeg"
+
 [display]
 
 window/stretch/mode="canvas_items"

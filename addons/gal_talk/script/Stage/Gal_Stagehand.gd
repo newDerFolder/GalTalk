@@ -10,5 +10,5 @@ func _ready() -> void:
 
 func apply_make(stage:Gal_Stage)->void:
 	for i in get_children():
-		if i is Gal_BlockingMark:
+		if i is Gal_RolePositionMark:
 			stage.blocking_dict[i.blocking]=i.position

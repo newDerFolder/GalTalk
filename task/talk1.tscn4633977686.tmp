@@ -1,0 +1,35 @@
+[gd_scene format=3 uid="uid://dygt4bojsxx84"]
+
+[ext_resource type="PackedScene" uid="uid://c4o80l4dtcbyb" path="res://addons/gal_talk/scene/stage/demo_stage.tscn" id="1_2i8dn"]
+[ext_resource type="Script" uid="uid://dapk38m7dmolw" path="res://addons/gal_talk/script/Story/Gal_SceneRes.gd" id="2_tdk0t"]
+[ext_resource type="Script" uid="uid://safm5a7u37qt" path="res://addons/gal_talk/script/Story/Block/Gal_BlockRes.gd" id="3_f6v5p"]
+[ext_resource type="Texture2D" uid="uid://dsxqtmgct5wxl" path="res://icon.svg" id="4_f6v5p"]
+[ext_resource type="Script" uid="uid://bpoyshgv7t5jc" path="res://addons/gal_talk/script/Image/Gal_ImageRes.gd" id="4_neyc4"]
+
+[sub_resource type="GDScript" id="GDScript_hwv2n"]
+script/source = "extends Node
+
+
+# Called when the node enters the scene tree for the first time.
+func _ready() -> void:
+	pass
+	#$Gal_PlayerNode.play_talk()
+	#$Gal_PlayerNode.jump_to_lab(\"关键时刻\")
+"
+
+[sub_resource type="Resource" id="Resource_bfaog"]
+script = ExtResource("4_neyc4")
+point = 1
+image = ExtResource("4_f6v5p")
+metadata/_custom_type_script = "uid://bpoyshgv7t5jc"
+
+[sub_resource type="Resource" id="Resource_2i8dn"]
+script = ExtResource("2_tdk0t")
+story = Array[ExtResource("3_f6v5p")]([SubResource("Resource_bfaog")])
+metadata/_custom_type_script = "uid://dapk38m7dmolw"
+
+[node name="Talk1" type="Node" unique_id=662776595]
+script = SubResource("GDScript_hwv2n")
+
+[node name="DemoStage" parent="." unique_id=384357105 instance=ExtResource("1_2i8dn")]
+story = SubResource("Resource_2i8dn")

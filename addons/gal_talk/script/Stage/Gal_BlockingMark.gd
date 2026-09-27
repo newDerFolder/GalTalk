@@ -1,3 +1,3 @@
-class_name Gal_BlockingMark extends Gal_StageMark
+class_name Gal_RolePositionMark extends Gal_StageMark
 
-@export var blocking:Gal_Enum.Blocking
+@export var pos:Gal_Enum.RolePosition

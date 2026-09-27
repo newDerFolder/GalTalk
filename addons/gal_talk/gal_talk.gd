@@ -3,17 +3,15 @@ extends EditorPlugin
 
 
 func _enable_plugin() -> void:
-	# Add autoloads here.
-	pass
+	add_autoload_singleton("GalTalk","res://addons/gal_talk/GalManager.tscn")
 
 
 func _disable_plugin() -> void:
-	# Remove autoloads here.
-	pass
+	remove_autoload_singleton("GalTalk")
 
 
 func _enter_tree() -> void:
-	# Initialization of the plugin goes here.
+	add_autoload_singleton("GalTalk","res://addons/gal_talk/GalManager.tscn")
 	pass
 
 

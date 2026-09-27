@@ -17,11 +17,9 @@ metadata/_custom_type_script = "uid://c02p7pftddolc"
 [node name="Gal_BlockingMark" type="Marker2D" parent="Gal_Stagehand" unique_id=200257541]
 position = Vector2(219, 378)
 script = ExtResource("3_tq4ha")
-blocking = 1
 metadata/_custom_type_script = "uid://rp6b4x41e68h"
 
 [node name="Gal_BlockingMark2" type="Marker2D" parent="Gal_Stagehand" unique_id=1900419680]
 position = Vector2(881, 383)
 script = ExtResource("3_tq4ha")
-blocking = 3
 metadata/_custom_type_script = "uid://rp6b4x41e68h"
