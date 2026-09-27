@@ -10,6 +10,7 @@ var role_pool:Dictionary[Gal_Enum.RolePosition,Vector2]={}
 func _ready() -> void:
 	if story==null:
 		push_error("story is null")
+	GalTalk.role_point_pos=role_pos_dict
 
 func _input(event: InputEvent) -> void:
 	if event is InputEventMouseButton:

@@ -6,9 +6,9 @@ func _ready() -> void:
 		pass
 	else:
 		push_error("get_parent() is not Gal_Stage")
-
+	apply_make(stage)
 
 func apply_make(stage:Gal_Stage)->void:
 	for i in get_children():
 		if i is Gal_RolePositionMark:
-			stage.blocking_dict[i.blocking]=i.position
+			stage.role_pos_dict[i.point]=i.position
