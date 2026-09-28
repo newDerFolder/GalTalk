@@ -2,7 +2,7 @@
 
 [ext_resource type="Script" uid="uid://cp8lsnva4tt4v" path="res://addons/gal_talk/script/Stage/Gal_Stage.gd" id="1_6bb0f"]
 [ext_resource type="Script" uid="uid://c02p7pftddolc" path="res://addons/gal_talk/script/Stage/Gal_Stagehand.gd" id="2_7w3ac"]
-[ext_resource type="Script" uid="uid://rp6b4x41e68h" path="res://addons/gal_talk/script/Stage/Gal_BlockingMark.gd" id="3_tq4ha"]
+[ext_resource type="Script" uid="uid://rp6b4x41e68h" path="res://addons/gal_talk/script/Stage/Gal_RolePositionMark.gd" id="3_tq4ha"]
 
 [node name="DemoStage" type="Control" unique_id=384357105]
 layout_mode = 3
@@ -24,4 +24,16 @@ metadata/_custom_type_script = "uid://rp6b4x41e68h"
 position = Vector2(881, 383)
 script = ExtResource("3_tq4ha")
 point = 3
+metadata/_custom_type_script = "uid://rp6b4x41e68h"
+
+[node name="Gal_BlockingMark3" type="Marker2D" parent="Gal_Stagehand" unique_id=178179981]
+position = Vector2(-251, 396)
+script = ExtResource("3_tq4ha")
+point = 4
+metadata/_custom_type_script = "uid://rp6b4x41e68h"
+
+[node name="Gal_BlockingMark4" type="Marker2D" parent="Gal_Stagehand" unique_id=722884261]
+position = Vector2(1392, 367)
+script = ExtResource("3_tq4ha")
+point = 5
 metadata/_custom_type_script = "uid://rp6b4x41e68h"

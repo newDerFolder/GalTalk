@@ -11,4 +11,4 @@ func _ready() -> void:
 func apply_make(stage:Gal_Stage)->void:
 	for i in get_children():
 		if i is Gal_RolePositionMark:
-			stage.role_pos_dict[i.point]=i.position
+			stage.role_points[i.point]=i.position

@@ -5,6 +5,8 @@
 [ext_resource type="Script" uid="uid://safm5a7u37qt" path="res://addons/gal_talk/script/Story/Block/Gal_BlockRes.gd" id="3_f6v5p"]
 [ext_resource type="Texture2D" uid="uid://dsxqtmgct5wxl" path="res://icon.svg" id="4_f6v5p"]
 [ext_resource type="Script" uid="uid://bpoyshgv7t5jc" path="res://addons/gal_talk/script/Image/Gal_ImageRes.gd" id="4_neyc4"]
+[ext_resource type="Script" uid="uid://c5xhimbyvfj1o" path="res://addons/gal_talk/script/Effect/Gal_Effect.gd" id="4_qkbc1"]
+[ext_resource type="Script" uid="uid://datu57ewn8x2d" path="res://addons/gal_talk/script/Effect/Gal_SlideInEffect.gd" id="5_lqm58"]
 
 [sub_resource type="GDScript" id="GDScript_hwv2n"]
 script/source = "extends Node
@@ -17,15 +19,27 @@ func _ready() -> void:
 	#$Gal_PlayerNode.jump_to_lab(\"关键时刻\")
 "
 
+[sub_resource type="Resource" id="Resource_7w3ac"]
+script = ExtResource("5_lqm58")
+slide_start = 4
+metadata/_custom_type_script = "uid://datu57ewn8x2d"
+
 [sub_resource type="Resource" id="Resource_bfaog"]
 script = ExtResource("4_neyc4")
 point = 1
+image = ExtResource("4_f6v5p")
+effects = Array[ExtResource("4_qkbc1")]([SubResource("Resource_7w3ac")])
+metadata/_custom_type_script = "uid://bpoyshgv7t5jc"
+
+[sub_resource type="Resource" id="Resource_dcqqf"]
+script = ExtResource("4_neyc4")
+point = 3
 image = ExtResource("4_f6v5p")
 metadata/_custom_type_script = "uid://bpoyshgv7t5jc"
 
 [sub_resource type="Resource" id="Resource_2i8dn"]
 script = ExtResource("2_tdk0t")
-story = Array[ExtResource("3_f6v5p")]([SubResource("Resource_bfaog")])
+story = Array[ExtResource("3_f6v5p")]([SubResource("Resource_bfaog"), SubResource("Resource_dcqqf")])
 metadata/_custom_type_script = "uid://dapk38m7dmolw"
 
 [node name="Talk1" type="Node" unique_id=662776595]
