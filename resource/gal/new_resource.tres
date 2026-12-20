@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="GalChapter" format=3 uid="uid://cjo0uk8evmgyb"]
+
+[ext_resource type="Script" uid="uid://bov6pntpd6on0" path="res://addons/gal_talk/script/content/GalContent.gd" id="1_ev1sq"]
+[ext_resource type="Script" uid="uid://dl2mjmh40so5v" path="res://addons/gal_talk/script/GalChapter.gd" id="2_3de58"]
+[ext_resource type="Script" uid="uid://bpxjuphr7kh8w" path="res://addons/gal_talk/script/content/GalTextContent.gd" id="2_cnc1t"]
+
+[sub_resource type="Resource" id="Resource_h7tww"]
+script = ExtResource("2_cnc1t")
+
+[resource]
+script = ExtResource("2_3de58")
+body = Array[ExtResource("1_ev1sq")]([SubResource("Resource_h7tww")])
+metadata/_custom_type_script = "uid://dl2mjmh40so5v"
