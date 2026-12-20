@@ -1,0 +1,49 @@
+[gd_scene format=3 uid="uid://bj4drq4eajkgh"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_7cxqj"]
+[ext_resource type="Texture2D" uid="uid://c5cddojdeopbt" path="res://addons/gal_talk/asset/icon/icon_file.png" id="1_ttryf"]
+[ext_resource type="Script" uid="uid://doocrcfacbh3l" path="res://addons/gal_talk/scene/editor/node/top_bar.gd" id="2_x2o6k"]
+
+[node name="TopBar" type="PanelContainer" unique_id=1242524818]
+offset_right = 1152.0
+offset_bottom = 42.0
+size_flags_horizontal = 3
+theme = ExtResource("1_7cxqj")
+script = ExtResource("2_x2o6k")
+
+[node name="HBox" type="HBoxContainer" parent="." unique_id=1087734729]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="HBox" unique_id=1190410004]
+layout_mode = 2
+text = "保存"
+icon = ExtResource("1_ttryf")
+
+[node name="VSeparator" type="VSeparator" parent="HBox" unique_id=18393551]
+layout_mode = 2
+
+[node name="FilePath" type="Label" parent="HBox" unique_id=328056749]
+layout_mode = 2
+
+[node name="Control" type="Control" parent="HBox" unique_id=1951008747]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="Label" type="Label" parent="HBox" unique_id=1801267153]
+layout_mode = 2
+text = "编辑模式切换"
+
+[node name="OptionButton" type="OptionButton" parent="HBox" unique_id=957686168]
+layout_mode = 2
+selected = 0
+item_count = 5
+popup/item_0/text = "通用"
+popup/item_0/id = 0
+popup/item_1/text = "作家"
+popup/item_1/id = 1
+popup/item_2/text = "动画师"
+popup/item_2/id = 2
+popup/item_3/text = "导演"
+popup/item_3/id = 3
+popup/item_4/text = "程序员"
+popup/item_4/id = 4

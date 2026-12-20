@@ -1,0 +1,8 @@
+[gd_resource type="Resource" script_class="CgContent" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/script/content/GalCgContent.gd" id="1_cg"]
+
+[resource]
+script = ExtResource("1_cg")
+fade_time = 0.3
+blocking = true

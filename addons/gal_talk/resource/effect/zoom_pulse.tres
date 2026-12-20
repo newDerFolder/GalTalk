@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ZoomEffect" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/resource/effect/ZoomEffect.gd" id="1_zoom"]
+
+[resource]
+script = ExtResource("1_zoom")
+scale_multiplier = 1.08
+duration = 0.35
+blocking = true

@@ -1,0 +1,32 @@
+[gd_scene format=3 uid="uid://cnwh2xb6hqpfo"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_gfoli"]
+[ext_resource type="Script" uid="uid://c52yjpmss7m71" path="res://addons/gal_talk/demo/demo.gd" id="1_script"]
+[ext_resource type="PackedScene" uid="uid://ic6mvlweepmi" path="res://addons/gal_talk/scene/gal_scene.tscn" id="2_scene"]
+[ext_resource type="Resource" uid="uid://b5vs4055koq68" path="res://addons/gal_talk/demo/demo_chapter.tres" id="3_chapter"]
+
+[node name="GalTalkDemo" type="Control" unique_id=2142366325]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_gfoli")
+script = ExtResource("1_script")
+
+[node name="GalScene" parent="." unique_id=245995919 instance=ExtResource("2_scene")]
+layout_mode = 1
+chapter = ExtResource("3_chapter")
+
+[node name="Hint" type="Label" parent="." unique_id=397383574]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 12.0
+offset_right = 420.0
+offset_bottom = 40.0
+theme_override_colors/font_color = Color(1, 1, 1, 1)
+theme_override_colors/font_shadow_color = Color(0, 0, 0, 0.6)
+theme_override_constants/shadow_offset_x = 2
+theme_override_constants/shadow_offset_y = 2
+text = "点击 / 空格继续"

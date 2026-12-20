@@ -1,0 +1,81 @@
+[gd_scene format=3 uid="uid://ic6mvlweepmi"]
+
+[ext_resource type="Script" uid="uid://pr3c3icl7ias" path="res://addons/gal_talk/scene/gal_scene.gd" id="1_xs5r8"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_50n51"]
+font_size = 30
+outline_size = 5
+outline_color = Color(0, 0, 0, 1)
+
+[node name="GalScene" type="Control" unique_id=271103604]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_xs5r8")
+
+[node name="BG" type="TextureRect" parent="." unique_id=1640607399]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 2
+expand_mode = 1
+
+[node name="Roles" type="Node2D" parent="." unique_id=972194367]
+
+[node name="Text" type="VBoxContainer" parent="." unique_id=84822199]
+visible = false
+z_index = 10
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+
+[node name="Control" type="Control" parent="Text" unique_id=350634111]
+layout_mode = 2
+size_flags_vertical = 3
+mouse_filter = 2
+
+[node name="HBox" type="HBoxContainer" parent="Text" unique_id=1872281339]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Text/HBox" unique_id=499392576]
+layout_mode = 2
+mouse_filter = 2
+
+[node name="Label" type="Label" parent="Text/HBox/PanelContainer" unique_id=951187896]
+layout_mode = 2
+theme_override_font_sizes/font_size = 24
+text = "CharacterName"
+label_settings = SubResource("LabelSettings_50n51")
+
+[node name="Control" type="Control" parent="Text/HBox" unique_id=1622911238]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="Text" unique_id=549938498]
+custom_minimum_size = Vector2(0, 200)
+layout_mode = 2
+mouse_filter = 2
+
+[node name="RichTextLabel" type="RichTextLabel" parent="Text/PanelContainer" unique_id=80228323]
+layout_mode = 2
+mouse_filter = 2
+theme_override_font_sizes/normal_font_size = 25
+bbcode_enabled = true
+text = "text"
+fit_content = true
+
+[connection signal="gui_input" from="." to="." method="_on_gui_input"]

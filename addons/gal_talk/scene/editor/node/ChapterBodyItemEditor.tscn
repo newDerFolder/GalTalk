@@ -1,0 +1,36 @@
+[gd_scene format=3 uid="uid://c8q2l4x9v7nk1"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://addons/gal_talk/scene/editor/node/ChapterBodyItemEditor.gd" id="2_item"]
+
+[node name="ChapterBodyItemEditor" type="PanelContainer" unique_id=1814512789]
+custom_minimum_size = Vector2(280, 0)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_theme")
+script = ExtResource("2_item")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1245387951]
+layout_mode = 2
+
+[node name="Header" type="PanelContainer" parent="VBoxContainer" unique_id=1553021447]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Header" unique_id=1412395863]
+layout_mode = 2
+text = "条目属性"
+
+[node name="PropertyScroll" type="ScrollContainer" parent="VBoxContainer" unique_id=1685758820]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="PropertyContainer" type="VBoxContainer" parent="VBoxContainer/PropertyScroll" unique_id=1866709374]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="WriterButton" type="Button" parent="VBoxContainer" unique_id=1893417260]
+visible = false
+layout_mode = 2
+text = "去作家模式编辑"
+tooltip_text = "切换到作家模式，以剧本卡片形式编辑本章节的文本"

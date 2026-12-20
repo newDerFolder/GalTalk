@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="GalCharacter" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/script/character/GalCharacter.gd" id="1_char"]
+[ext_resource type="Texture2D" path="res://addons/gal_talk/asset/icon/GalTalk0.4Icon.png" id="2_tex"]
+
+[resource]
+script = ExtResource("1_char")
+name = "Gal-chan"
+des = "演示用占位角色（使用插件自带图标）"
+texture = ExtResource("2_tex")
+display_scale = 0.5

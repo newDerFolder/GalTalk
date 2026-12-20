@@ -1,0 +1,76 @@
+[gd_scene format=3 uid="uid://cut6csvenmtug"]
+
+[ext_resource type="Script" uid="uid://707ik8fi7qqq" path="res://addons/gal_talk/scene/editor/animator_editor.gd" id="1_anim"]
+[ext_resource type="PackedScene" uid="uid://bj4drq4eajkgh" path="res://addons/gal_talk/scene/editor/node/TopBar.tscn" id="1_wtyht"]
+[ext_resource type="PackedScene" uid="uid://fk1dhy4euba" path="res://addons/gal_talk/scene/editor/node/FileTree.tscn" id="2_gi4mn"]
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="2_theme"]
+[ext_resource type="PackedScene" uid="uid://b72ptfd2bwvyi" path="res://addons/gal_talk/scene/editor/node/CharacterPreview.tscn" id="3_wtyht"]
+
+[node name="AnimatorEditor" type="Control" unique_id=1778156684]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("2_theme")
+script = ExtResource("1_anim")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=1008470055]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" parent="VBox" unique_id=1242524818 instance=ExtResource("1_wtyht")]
+layout_mode = 2
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBox" unique_id=252717000]
+layout_mode = 2
+size_flags_vertical = 3
+split_offsets = PackedInt32Array(228)
+split_offset = 228
+
+[node name="FileTree" parent="VBox/HSplitContainer" unique_id=992822395 instance=ExtResource("2_gi4mn")]
+layout_mode = 2
+root_path = "res://resource/gal/character/"
+extensions = PackedStringArray(".tres")
+
+[node name="Workspace" type="HSplitContainer" parent="VBox/HSplitContainer" unique_id=252717001]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="CharacterPreview" parent="VBox/HSplitContainer/Workspace" unique_id=1415533174 instance=ExtResource("3_wtyht")]
+layout_mode = 2
+
+[node name="PropertyPanel" type="PanelContainer" parent="VBox/HSplitContainer/Workspace" unique_id=252717002]
+custom_minimum_size = Vector2(300, 0)
+layout_mode = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBox/HSplitContainer/Workspace/PropertyPanel" unique_id=252717003]
+layout_mode = 2
+
+[node name="Header" type="PanelContainer" parent="VBox/HSplitContainer/Workspace/PropertyPanel/VBoxContainer" unique_id=252717004]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBox/HSplitContainer/Workspace/PropertyPanel/VBoxContainer/Header" unique_id=252717005]
+layout_mode = 2
+text = "角色属性"
+
+[node name="SelectedPathLabel" type="Label" parent="VBox/HSplitContainer/Workspace/PropertyPanel/VBoxContainer" unique_id=252717006]
+modulate = Color(1, 1, 1, 0.6)
+layout_mode = 2
+clip_text = true
+
+[node name="PropertyScroll" type="ScrollContainer" parent="VBox/HSplitContainer/Workspace/PropertyPanel/VBoxContainer" unique_id=252717007]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="PropertyContainer" type="VBoxContainer" parent="VBox/HSplitContainer/Workspace/PropertyPanel/VBoxContainer/PropertyScroll" unique_id=252717008]
+layout_mode = 2
+size_flags_horizontal = 3

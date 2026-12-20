@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="FlashEffect" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/resource/effect/FlashEffect.gd" id="1_flash"]
+
+[resource]
+script = ExtResource("1_flash")
+color = Color(1, 1, 1, 0.85)
+duration = 0.35
+blocking = true

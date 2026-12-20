@@ -1,20 +1,19 @@
 @tool
 extends EditorPlugin
 
-
-func _enable_plugin() -> void:
-	add_autoload_singleton("GalTalk","res://addons/gal_talk/GalManager.tscn")
-
-
-func _disable_plugin() -> void:
-	remove_autoload_singleton("GalTalk")
+const DEMO_SCENE := "res://addons/gal_talk/demo/demo.tscn"
 
 
 func _enter_tree() -> void:
-	add_autoload_singleton("GalTalk","res://addons/gal_talk/GalManager.tscn")
-	pass
+	add_tool_menu_item("Open GalTalk Demo", _open_demo)
 
 
 func _exit_tree() -> void:
-	# Clean-up of the plugin goes here.
-	pass
+	remove_tool_menu_item("Open GalTalk Demo")
+
+
+func _open_demo() -> void:
+	if FileAccess.file_exists(DEMO_SCENE):
+		EditorInterface.open_scene_from_path(DEMO_SCENE)
+	else:
+		push_warning("GalTalk: 找不到演示场景 " + DEMO_SCENE)

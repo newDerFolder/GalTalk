@@ -1,0 +1,61 @@
+[gd_scene format=3 uid="uid://7stowcdy581o"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" uid="uid://d2djxsiheivq1" path="res://addons/gal_talk/scene/editor/node/ChapterBodyEditor.gd" id="2_cbe"]
+
+[node name="ChapterBodyItems" type="PanelContainer" unique_id=432176532]
+custom_minimum_size = Vector2(200, 200)
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_theme")
+script = ExtResource("2_cbe")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1148031641]
+layout_mode = 2
+
+[node name="Header" type="PanelContainer" parent="VBoxContainer" unique_id=1527230945]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Header" unique_id=1974350892]
+layout_mode = 2
+text = "章节内容"
+
+[node name="Toolbar" type="HBoxContainer" parent="VBoxContainer" unique_id=1317520125]
+layout_mode = 2
+
+[node name="AddMenu" type="MenuButton" parent="VBoxContainer/Toolbar" unique_id=1650055123]
+layout_mode = 2
+text = "＋ 添加内容"
+
+[node name="MoveUp" type="Button" parent="VBoxContainer/Toolbar" unique_id=1144239741]
+layout_mode = 2
+disabled = true
+text = "上移"
+
+[node name="MoveDown" type="Button" parent="VBoxContainer/Toolbar" unique_id=1273946882]
+layout_mode = 2
+disabled = true
+text = "下移"
+
+[node name="Duplicate" type="Button" parent="VBoxContainer/Toolbar" unique_id=1426539676]
+layout_mode = 2
+disabled = true
+text = "复制"
+
+[node name="Delete" type="Button" parent="VBoxContainer/Toolbar" unique_id=1772436984]
+layout_mode = 2
+disabled = true
+text = "删除"
+
+[node name="ItemScroll" type="ScrollContainer" parent="VBoxContainer" unique_id=1532478977]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="ItemList" type="VBoxContainer" parent="VBoxContainer/ItemScroll" unique_id=1901147807]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="AddMenuBottom" type="MenuButton" parent="VBoxContainer" unique_id=1930487127]
+layout_mode = 2
+text = "＋ 添加内容"

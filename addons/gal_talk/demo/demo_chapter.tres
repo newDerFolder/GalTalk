@@ -1,0 +1,99 @@
+[gd_resource type="Resource" script_class="GalChapter" format=3 uid="uid://b5vs4055koq68"]
+
+[ext_resource type="Script" uid="uid://bov6pntpd6on0" path="res://addons/gal_talk/script/content/GalContent.gd" id="1_content"]
+[ext_resource type="Script" uid="uid://dl2mjmh40so5v" path="res://addons/gal_talk/script/GalChapter.gd" id="2_chapter"]
+[ext_resource type="Script" uid="uid://byraruuipaui7" path="res://addons/gal_talk/script/content/GalBgContent.gd" id="3_bg"]
+[ext_resource type="Script" uid="uid://bpxjuphr7kh8w" path="res://addons/gal_talk/script/content/GalTextContent.gd" id="4_text"]
+[ext_resource type="Script" uid="uid://c7jkqdtqv5pjy" path="res://addons/gal_talk/script/content/GalAddCharacterContent.gd" id="5_add"]
+[ext_resource type="Script" uid="uid://caetdn3sb68ls" path="res://addons/gal_talk/script/content/GalRemoveCharacterContent.gd" id="6_remove"]
+[ext_resource type="Script" uid="uid://ciuwgcbre582b" path="res://addons/gal_talk/script/content/GalWaitContent.gd" id="7_wait"]
+[ext_resource type="Script" uid="uid://ede326qgue0v" path="res://addons/gal_talk/script/content/GalTogetherContent.gd" id="8_together"]
+[ext_resource type="Script" uid="uid://c0oxqesl8fjv7" path="res://addons/gal_talk/script/content/GalSignalContent.gd" id="9_signal"]
+[ext_resource type="Script" uid="uid://b2x8qy18v0r7d" path="res://addons/gal_talk/script/content/GalHideTextContent.gd" id="10_hide"]
+[ext_resource type="Texture2D" uid="uid://tnjusi360gpi" path="res://addons/gal_talk/asset/background/Library.png" id="11_library"]
+[ext_resource type="Texture2D" uid="uid://bckuybr4o07iq" path="res://addons/gal_talk/asset/background/park.png" id="12_park"]
+[ext_resource type="Resource" path="res://addons/gal_talk/demo/demo_character.tres" id="13_character"]
+
+[sub_resource type="Resource" id="bg_park"]
+script = ExtResource("3_bg")
+bg = ExtResource("12_park")
+
+[sub_resource type="Resource" id="text_intro"]
+script = ExtResource("4_text")
+text = "欢迎来到 gal_talk 独立演示。点击鼠标左键或按空格继续。"
+
+[sub_resource type="Resource" id="bg_library"]
+script = ExtResource("3_bg")
+bg = ExtResource("11_library")
+
+[sub_resource type="Resource" id="add_left"]
+script = ExtResource("5_add")
+character = ExtResource("13_character")
+slot = 1
+
+[sub_resource type="Resource" id="add_right"]
+script = ExtResource("5_add")
+character = ExtResource("13_character")
+slot = 2
+
+[sub_resource type="Resource" id="together_characters"]
+script = ExtResource("8_together")
+contents = Array[ExtResource("1_content")]([SubResource("add_left"), SubResource("add_right")])
+
+[sub_resource type="Resource" id="text_left"]
+script = ExtResource("4_text")
+text = "你好，我是站在左边的角色。"
+slot = 1
+
+[sub_resource type="Resource" id="text_right"]
+script = ExtResource("4_text")
+text = "我是右边的角色。右侧槽位会自动水平翻转立绘。"
+slot = 2
+
+[sub_resource type="Resource" id="text_auto"]
+script = ExtResource("4_text")
+text = "这一句使用 Auto 槽位，会沿用上一个说话角色的名字。"
+
+[sub_resource type="Resource" id="signal_mid"]
+script = ExtResource("9_signal")
+event_name = "demo_mid"
+args = ["右侧角色已登场"]
+
+[sub_resource type="Resource" id="text_narration"]
+script = ExtResource("4_text")
+text = "这一句使用 No 槽位：即使场上有角色，也不会显示说话人名字。"
+slot = -1
+
+[sub_resource type="Resource" id="remove_right"]
+script = ExtResource("6_remove")
+slot = 2
+
+[sub_resource type="Resource" id="wait_short"]
+script = ExtResource("7_wait")
+seconds = 0.6
+
+[sub_resource type="Resource" id="text_bbcode"]
+script = ExtResource("4_text")
+text = "[color=yellow]右边的人已经离场了。[/color] 这行文本使用了 BBCode。"
+slot = 1
+
+[sub_resource type="Resource" id="remove_all"]
+script = ExtResource("6_remove")
+remove_all = true
+
+[sub_resource type="Resource" id="hide_panel"]
+script = ExtResource("10_hide")
+clear = true
+
+[sub_resource type="Resource" id="wait_hidden"]
+script = ExtResource("7_wait")
+seconds = 0.4
+
+[sub_resource type="Resource" id="text_end"]
+script = ExtResource("4_text")
+text = "演示结束。再次点击会触发 chapter_finish。"
+slot = -1
+
+[resource]
+script = ExtResource("2_chapter")
+body = Array[ExtResource("1_content")]([SubResource("bg_park"), SubResource("text_intro"), SubResource("bg_library"), SubResource("together_characters"), SubResource("text_left"), SubResource("text_right"), SubResource("text_auto"), SubResource("signal_mid"), SubResource("text_narration"), SubResource("remove_right"), SubResource("wait_short"), SubResource("text_bbcode"), SubResource("remove_all"), SubResource("hide_panel"), SubResource("wait_hidden"), SubResource("text_end")])

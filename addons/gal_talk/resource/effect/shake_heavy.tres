@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="ShakeContent" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/script/content/GalShakeContent.gd" id="1_shake"]
+
+[resource]
+script = ExtResource("1_shake")
+strength = 18.0
+duration = 0.5
+frequency = 30.0

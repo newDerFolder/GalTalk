@@ -1,6 +1,0 @@
-[gd_scene format=3 uid="uid://cc4qv1lakwjeg"]
-
-[ext_resource type="Script" uid="uid://bux118atw1hq1" path="res://addons/gal_talk/gal_manager.gd" id="1_wkmfn"]
-
-[node name="GalManager" type="Node" unique_id=1901655858]
-script = ExtResource("1_wkmfn")

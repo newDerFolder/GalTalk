@@ -1,0 +1,69 @@
+[gd_scene format=3 uid="uid://d3ygj4u7iijcm"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" uid="uid://bxig52ubmdode" path="res://addons/gal_talk/scene/editor/node/RunPreview.gd" id="2_rprev"]
+
+[node name="RunPreview" type="PanelContainer" unique_id=1548723304]
+custom_minimum_size = Vector2(300, 200)
+offset_right = 100.0
+offset_bottom = 75.0
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_theme")
+script = ExtResource("2_rprev")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1671876959]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=2088166291]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/PanelContainer" unique_id=398549499]
+layout_mode = 2
+text = "运行预览"
+
+[node name="PreviewArea" type="Control" parent="VBoxContainer" unique_id=1098374211]
+custom_minimum_size = Vector2(320, 180)
+clip_contents = true
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="Backdrop" type="ColorRect" parent="VBoxContainer/PreviewArea" unique_id=1752036402]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.05, 0.05, 0.07, 1)
+
+[node name="Placeholder" type="Label" parent="VBoxContainer/PreviewArea" unique_id=1284557133]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+text = "从左侧文件树选择章节后开始预览"
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="Controls" type="HBoxContainer" parent="VBoxContainer" unique_id=940512646]
+layout_mode = 2
+
+[node name="ReplayButton" type="Button" parent="VBoxContainer/Controls" unique_id=1830761245]
+layout_mode = 2
+disabled = true
+text = "重播"
+
+[node name="AdvanceButton" type="Button" parent="VBoxContainer/Controls" unique_id=1443913829]
+layout_mode = 2
+disabled = true
+text = "下一步"
+
+[node name="AutoCheck" type="Button" parent="VBoxContainer/Controls" unique_id=1330912407]
+layout_mode = 2
+disabled = true
+toggle_mode = true
+text = "自动播放"

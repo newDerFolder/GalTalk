@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="MoveCharacterContent" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/script/content/GalMoveCharacterContent.gd" id="1_move"]
+
+[resource]
+script = ExtResource("1_move")
+slot = 1
+offset = Vector2(0, -40)
+duration = 0.3
+blocking = true

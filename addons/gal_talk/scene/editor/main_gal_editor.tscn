@@ -1,0 +1,64 @@
+[gd_scene format=3 uid="uid://bjmk2v3fqcxvi"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_4f0pb"]
+[ext_resource type="PackedScene" uid="uid://bj4drq4eajkgh" path="res://addons/gal_talk/scene/editor/node/TopBar.tscn" id="2_p8rr4"]
+[ext_resource type="Script" uid="uid://c840uwex4jbwh" path="res://addons/gal_talk/scene/editor/main_gal_editor.gd" id="2_xbs2f"]
+[ext_resource type="PackedScene" uid="uid://fk1dhy4euba" path="res://addons/gal_talk/scene/editor/node/FileTree.tscn" id="4_uj41f"]
+[ext_resource type="PackedScene" uid="uid://d3ygj4u7iijcm" path="res://addons/gal_talk/scene/editor/node/RunPreview.tscn" id="5_fiwy1"]
+[ext_resource type="PackedScene" uid="uid://7stowcdy581o" path="res://addons/gal_talk/scene/editor/node/ChapterBodyEditor.tscn" id="6_74u1c"]
+[ext_resource type="PackedScene" uid="uid://c8q2l4yav7nk1" path="res://addons/gal_talk/scene/editor/node/ChapterBodyItemEditor.tscn" id="7_item"]
+
+[node name="MainGalEditor" type="Control" unique_id=128191406]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_4f0pb")
+script = ExtResource("2_xbs2f")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=2086553639]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" parent="VBox" unique_id=1242524818 instance=ExtResource("2_p8rr4")]
+layout_mode = 2
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBox" unique_id=760698602]
+layout_mode = 2
+size_flags_vertical = 3
+split_offsets = PackedInt32Array(240, -320)
+split_offset = 240
+
+[node name="LeftTabs" type="TabContainer" parent="VBox/HSplitContainer" unique_id=1886480943]
+custom_minimum_size = Vector2(220, 0)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+current_tab = 0
+
+[node name="FileTree" parent="VBox/HSplitContainer/LeftTabs" unique_id=992822395 instance=ExtResource("4_uj41f")]
+layout_mode = 2
+metadata/_tab_index = 0
+
+[node name="ChapterBodyItems" parent="VBox/HSplitContainer/LeftTabs" unique_id=432176532 instance=ExtResource("6_74u1c")]
+visible = false
+custom_minimum_size = Vector2(300, 200)
+layout_mode = 2
+metadata/_tab_index = 1
+
+[node name="RunPreview" parent="VBox/HSplitContainer" unique_id=1548723304 instance=ExtResource("5_fiwy1")]
+layout_mode = 2
+accessibility_region = true
+
+[node name="ChapterBodyItemEditor" parent="VBox/HSplitContainer" unique_id=1814512789 instance=ExtResource("7_item")]
+layout_mode = 2
+
+[connection signal="file_activated" from="VBox/HSplitContainer/LeftTabs/FileTree" to="." method="_on_file_tree_file_activated"]
+[connection signal="item_selected" from="VBox/HSplitContainer/LeftTabs/ChapterBodyItems" to="." method="_on_body_item_selected"]
+[connection signal="content_changed" from="VBox/HSplitContainer/ChapterBodyItemEditor" to="." method="_on_item_content_changed"]

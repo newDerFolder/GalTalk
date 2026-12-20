@@ -1,0 +1,66 @@
+[gd_scene format=3 uid="uid://b72ptfd2bwvyi"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://addons/gal_talk/scene/editor/node/CharacterPreview.gd" id="2_cp"]
+
+[node name="CharacterPreview" type="PanelContainer" unique_id=1415533174]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_theme")
+script = ExtResource("2_cp")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1565953616]
+layout_mode = 2
+
+[node name="Header" type="PanelContainer" parent="VBoxContainer" unique_id=336095389]
+layout_mode = 2
+
+[node name="HBox" type="HBoxContainer" parent="VBoxContainer/Header" unique_id=95374320]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Header/HBox" unique_id=178644735]
+layout_mode = 2
+text = "角色预览"
+
+[node name="Spacer" type="Control" parent="VBoxContainer/Header/HBox" unique_id=95374321]
+layout_mode = 2
+size_flags_horizontal = 3
+
+[node name="SlotLabel" type="Label" parent="VBoxContainer/Header/HBox" unique_id=95374322]
+layout_mode = 2
+text = "预览槽位"
+
+[node name="SlotOption" type="OptionButton" parent="VBoxContainer/Header/HBox" unique_id=95374323]
+layout_mode = 2
+
+[node name="HintLabel" type="Label" parent="VBoxContainer" unique_id=1968797930]
+layout_mode = 2
+text = "可拖动立绘调整角色位置，尽量使其位于光标中心；右侧槽位会自动水平翻转"
+autowrap_mode = 3
+
+[node name="PreviewArea" type="Control" parent="VBoxContainer" unique_id=95374324]
+clip_contents = true
+custom_minimum_size = Vector2(240, 180)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+mouse_filter = 0
+
+[node name="Footer" type="HBoxContainer" parent="VBoxContainer" unique_id=95374325]
+layout_mode = 2
+
+[node name="InfoLabel" type="Label" parent="VBoxContainer/Footer" unique_id=95374326]
+layout_mode = 2
+size_flags_horizontal = 3
+clip_text = true
+text = "从左侧文件树选择角色资源"
+
+[node name="ResetOffsetButton" type="Button" parent="VBoxContainer/Footer" unique_id=95374327]
+layout_mode = 2
+text = "重置偏移"
+tooltip_text = "将角色偏移恢复为 (0, 0)"

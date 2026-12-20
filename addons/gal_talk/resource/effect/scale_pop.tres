@@ -1,0 +1,10 @@
+[gd_resource type="Resource" script_class="ScaleCharacterContent" format=3]
+
+[ext_resource type="Script" path="res://addons/gal_talk/script/content/GalScaleCharacterContent.gd" id="1_scale"]
+
+[resource]
+script = ExtResource("1_scale")
+slot = 1
+multiplier = 1.15
+duration = 0.3
+blocking = true

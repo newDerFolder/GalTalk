@@ -1,0 +1,39 @@
+[gd_scene format=3 uid="uid://fk1dhy4euba"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_rre7y"]
+[ext_resource type="Script" uid="uid://drhbbhlrutrjv" path="res://addons/gal_talk/scene/editor/node/FileTree.gd" id="2_ftree"]
+
+[sub_resource type="LabelSettings" id="LabelSettings_rre7y"]
+font_size = 12
+font_color = Color(0.57700837, 0.5770084, 0.57700837, 1)
+
+[node name="FileTree" type="PanelContainer" unique_id=992822395]
+offset_right = 211.0
+offset_bottom = 143.0
+theme = ExtResource("1_rre7y")
+script = ExtResource("2_ftree")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=580609820]
+layout_mode = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=1043391466]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/PanelContainer" unique_id=192771516]
+layout_mode = 2
+text = "文件树"
+
+[node name="Label2" type="Label" parent="VBoxContainer" unique_id=461619172]
+layout_mode = 2
+text = "GalTalk资源文件应存储至res://resource/gal/路径下"
+label_settings = SubResource("LabelSettings_rre7y")
+autowrap_mode = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=1961159534]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="VBoxContainer" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" unique_id=643013713]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3

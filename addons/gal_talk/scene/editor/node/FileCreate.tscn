@@ -1,0 +1,22 @@
+[gd_scene format=3 uid="uid://c21rqyg7ljws6"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_obua5"]
+
+[node name="FileCreate" type="PanelContainer" unique_id=932554283]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_obua5")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=589338710]
+layout_mode = 2
+
+[node name="Button" type="Button" parent="VBoxContainer" unique_id=1569013259]
+layout_mode = 2
+text = "aaaa"
+
+[node name="Label" type="Label" parent="VBoxContainer" unique_id=1359855552]
+layout_mode = 2
+text = "创建或选择文件"

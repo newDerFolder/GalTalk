@@ -1,0 +1,47 @@
+[gd_scene format=3 uid="uid://bdlau0hes4ur5"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://addons/gal_talk/scene/editor/node/GalTextEditor.gd" id="2_script"]
+
+[node name="GalTextEditor" type="PanelContainer" unique_id=1777532766]
+size_flags_horizontal = 3
+size_flags_vertical = 3
+theme = ExtResource("1_theme")
+script = ExtResource("2_script")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=2031475601]
+layout_mode = 2
+
+[node name="Header" type="PanelContainer" parent="VBoxContainer" unique_id=2031475602]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/Header" unique_id=2031475603]
+layout_mode = 2
+text = "章节剧本"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=181357052]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="ContentList" type="VBoxContainer" parent="VBoxContainer/ScrollContainer" unique_id=1728252529]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+
+[node name="Toolbar" type="HBoxContainer" parent="VBoxContainer" unique_id=2031475604]
+layout_mode = 2
+
+[node name="AddTextButton" type="Button" parent="VBoxContainer/Toolbar" unique_id=2031475605]
+layout_mode = 2
+text = "＋ 添加文本"
+
+[node name="AddBgButton" type="Button" parent="VBoxContainer/Toolbar" unique_id=2031475606]
+layout_mode = 2
+text = "＋ 添加背景"
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer/Toolbar" unique_id=2031475607]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 2

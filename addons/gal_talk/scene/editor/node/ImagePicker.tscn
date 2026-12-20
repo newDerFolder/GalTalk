@@ -1,0 +1,68 @@
+[gd_scene format=3 uid="uid://oossmlws74n"]
+
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="Script" path="res://addons/gal_talk/scene/editor/node/ImagePicker.gd" id="2_script"]
+
+[node name="ImagePicker" type="Window" unique_id=1037966861]
+visible = false
+theme = ExtResource("1_theme")
+title = "GalTalk图片选择器"
+initial_position = 3
+size = Vector2i(800, 500)
+min_size = Vector2i(560, 360)
+script = ExtResource("2_script")
+
+[node name="VBoxContainer" type="VBoxContainer" parent="." unique_id=1681457660]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="PanelContainer" type="PanelContainer" parent="VBoxContainer" unique_id=1552096435]
+layout_mode = 2
+
+[node name="Label" type="Label" parent="VBoxContainer/PanelContainer" unique_id=737420708]
+custom_minimum_size = Vector2(25, 25)
+layout_mode = 2
+text = "会从res://addons/gal_talk/asset/和res://asset/文件夹下快速预览和渲染图片(建议您放置在规范的路径下)"
+autowrap_mode = 3
+
+[node name="SearchBar" type="HBoxContainer" parent="VBoxContainer" unique_id=1662870451]
+layout_mode = 2
+
+[node name="SearchLineEdit" type="LineEdit" parent="VBoxContainer/SearchBar" unique_id=640550975]
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "搜索文件名称"
+clear_button_enabled = true
+
+[node name="BrowseButton" type="Button" parent="VBoxContainer/SearchBar" unique_id=1662870452]
+layout_mode = 2
+text = "浏览其他文件…"
+tooltip_text = "从项目中选择不在上述目录下的图片"
+
+[node name="ScrollContainer" type="ScrollContainer" parent="VBoxContainer" unique_id=1169057225]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="GridContainer" type="GridContainer" parent="VBoxContainer/ScrollContainer" unique_id=1751458284]
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+columns = 4
+
+[node name="Footer" type="HBoxContainer" parent="VBoxContainer" unique_id=1662870453]
+layout_mode = 2
+
+[node name="StatusLabel" type="Label" parent="VBoxContainer/Footer" unique_id=1662870454]
+layout_mode = 2
+size_flags_horizontal = 3
+horizontal_alignment = 0
+text = ""
+
+[node name="CloseButton" type="Button" parent="VBoxContainer/Footer" unique_id=1662870455]
+layout_mode = 2
+text = "关闭"

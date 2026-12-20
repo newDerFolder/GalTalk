@@ -1,0 +1,40 @@
+[gd_scene format=3 uid="uid://cqqutvqt2ywwj"]
+
+[ext_resource type="Script" uid="uid://b337tfq0xcssy" path="res://addons/gal_talk/scene/editor/writer_editor.gd" id="1_78fb7"]
+[ext_resource type="Theme" uid="uid://dav0ix83pwas1" path="res://addons/gal_talk/resource/GalTalk0.4Theme.tres" id="1_theme"]
+[ext_resource type="PackedScene" uid="uid://bj4drq4eajkgh" path="res://addons/gal_talk/scene/editor/node/TopBar.tscn" id="2_0pqde"]
+[ext_resource type="PackedScene" uid="uid://fk1dhy4euba" path="res://addons/gal_talk/scene/editor/node/FileTree.tscn" id="3_k1umb"]
+[ext_resource type="PackedScene" uid="uid://bdlau0hes4ur5" path="res://addons/gal_talk/scene/editor/node/GalTextEditor.tscn" id="4_sau1d"]
+
+[node name="WriterEditor" type="Control" unique_id=1503954683]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = ExtResource("1_theme")
+script = ExtResource("1_78fb7")
+
+[node name="VBox" type="VBoxContainer" parent="." unique_id=548389418]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="TopBar" parent="VBox" unique_id=1242524818 instance=ExtResource("2_0pqde")]
+layout_mode = 2
+
+[node name="HSplitContainer" type="HSplitContainer" parent="VBox" unique_id=1296080605]
+layout_mode = 2
+size_flags_vertical = 3
+split_offsets = PackedInt32Array(228)
+split_offset = 228
+
+[node name="FileTree" parent="VBox/HSplitContainer" unique_id=992822395 instance=ExtResource("3_k1umb")]
+layout_mode = 2
+
+[node name="GalTextEditor" parent="VBox/HSplitContainer" unique_id=1777532766 instance=ExtResource("4_sau1d")]
+layout_mode = 2
